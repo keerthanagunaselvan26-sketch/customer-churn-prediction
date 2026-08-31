@@ -98,3 +98,17 @@ Final Model
 Prediction Pipeline
    ↓
 Streamlit Application
+
+## 📸 Application Screenshots
+
+### 🟢 Low Risk — No Churn
+
+![Low Risk Prediction](screenshots/low_risk.png)
+
+### 🟡 Medium Risk — Churn
+
+![Medium Risk Prediction](screenshots/medium_risk.png)
+
+### 🔴 High Risk — Churn
+
+![High Risk Prediction](screenshots/high_risk.png)
