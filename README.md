@@ -18,8 +18,6 @@ The system can help businesses identify customers who are at risk of leaving and
 
 **Dataset:** Telco Customer Churn – IBM Dataset
 
-**File name:** `Customer_Churn_Dataset.xlsx`
-
 **File format:** Excel (`.xlsx`)
 
 The dataset contains information about telecommunications customers, including:
@@ -46,7 +44,14 @@ The dataset contains information about telecommunications customers, including:
 - `Yes` → Customer churned
 - `No` → Customer did not churn
 
----
+### Dataset Availability
+
+The original dataset is **not included in this GitHub repository**.
+
+Users should obtain the Telco Customer Churn – IBM dataset from an authorized source and place the downloaded file in:
+
+```text
+data/Customer_Churn_Dataset.xlsx
 
 ## 🛠️ Technologies Used
 
